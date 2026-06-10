@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flappy Birthday - LEVEL 19!</title>
+  <!-- Google Fonts: Retro pixel fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- CRT Screen overlay elements -->
+  <div class="crt-overlay"></div>
+  <div class="crt-scanlines"></div>
+
+  <!-- Game Container Box -->
+  <div class="game-container">
+
+    <!-- Header -->
+    <header class="game-header">
+      <h1 class="neon-title">FLAPPY BIRTHDAY</h1>
+      <div class="sub-title">REACH AGE 19 TO WIN!</div>
+    </header>
+
+    <!-- Canvas Wrapper with CRT Scanline flicker effect -->
+    <div class="canvas-wrapper">
+      <canvas id="gameCanvas" width="400" height="560"></canvas>
+
+      <!-- Start / Ready Screen Overlay -->
+      <div id="start-screen" class="screen-overlay">
+        <div class="overlay-content">
+          <h2 class="flashing-text pink-text">CLICK TO START</h2>
+          <p class="control-tip">CLICK, TAP OR PRESS SPACE TO FLAP</p>
+        </div>
+      </div>
+
+      <!-- Game Over Screen Overlay -->
+      <div id="game-over-screen" class="screen-overlay" style="display: none;">
+        <div class="overlay-content">
+          <h2 class="flashing-text red-text">GAME OVER</h2>
+          <p class="final-score-text">AGE REACHED: <span id="final-age-display">0</span></p>
+          <button id="restart-btn" class="arcade-btn">TRY AGAIN</button>
+        </div>
+      </div>
+
+      <!-- Victory / Happy Birthday Screen Overlay -->
+      <div id="birthday-screen" class="screen-overlay" style="display: none;">
+        <div class="overlay-content victory-content">
+          <div class="trophy-icon">🏆</div>
+          <h2 class="neon-pink-text victory-title animate-bounce">19 YEARS OF LIFE PASSED</h2>
+          <h1 class="neon-cyan-text celebration-header">HAPPY 19TH<br>BIRTHDAY BROOO!</h1>
+          <p class="celebration-msg">YOU HAVE SUCCESSFULLY COMPLETED THE GAME OF AGE 18!</p>
+          <div class="birthday-card">
+            <p>"MAY YOUR COMPILER NEVER ERROR AND YOUR CODE POWER BE MAXED OUT!"</p>
+            <!-- Birthday card message fixed -->
+          </div>
+          <button id="victory-restart-btn" class="arcade-btn green-btn">PLAY AGAIN</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Instructions & Controls -->
+    <footer class="game-footer">
+      <div class="instructions">
+        <span>CONTROLS:</span> [SPACEBAR], [CLICK], or [TAP] TO FLAP
+      </div>
+      <div class="audio-control">
+        <button id="mute-toggle" class="arcade-btn-mini">SOUND: ON</button>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
