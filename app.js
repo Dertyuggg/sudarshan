@@ -315,7 +315,7 @@ function update() {
         playScoreSound();
         
         // WIN TRIGGER CONDITION
-        if (age === 19) {
+        if (age === 4) {
           triggerVictory();
           return;
         }
